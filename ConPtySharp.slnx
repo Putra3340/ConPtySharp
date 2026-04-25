@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ConPtyTest/ConPtyTest.csproj" />
+  <Project Path="ConPtySharp.csproj" />
+</Solution>
