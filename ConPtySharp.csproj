@@ -10,18 +10,18 @@
     <Title>Windows Pseudo Console Wrapper</Title>
     <Description>Managed wrapper for Windows Pseudo Console (ConPTY).</Description>
     <PackageTags>conpty terminal winapi pty console</PackageTags>
-    <PackageIcon>conptysharp.png</PackageIcon>
+    <PackageIcon></PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/Putra3340/ConPtySharp</RepositoryUrl>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
   </PropertyGroup>
 
   <ItemGroup>
-    <None Include="C:\Users\Administrator\Downloads\conptysharp.png">
+    <None Update="LICENSE">
       <Pack>True</Pack>
       <PackagePath>\</PackagePath>
     </None>
-  </ItemGroup>
-
-  <ItemGroup>
     <None Update="README.md">
       <Pack>True</Pack>
       <PackagePath>\</PackagePath>
